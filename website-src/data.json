@@ -100,7 +100,8 @@
       "karnal",
       "solapur",
       "hisar",
-      "mangaluru"
+      "mangaluru",
+      "salem"
     ],
     "certification": [
       "online"
@@ -16352,6 +16353,82 @@
         "Batches and fees on enquiry"
       ],
       "mode": "offline"
+    },
+    {
+      "slug": "shankar-ias-academy-salem",
+      "type": "coaching",
+      "name": "Shankar IAS Academy, Salem",
+      "city": "salem",
+      "locality": "Junction Main Road",
+      "address": "No. 207/5 United Arcade, Kauveri Avenue, State Bank Colony, Junction Main Road, Salem, Tamil Nadu 636004",
+      "estd": null,
+      "exams": [
+        "ias",
+        "upsc",
+        "tnpsc"
+      ],
+      "verified": true,
+      "website": "https://www.shankariasacademy.com/salem/",
+      "about": "Shankar IAS Academy's official Salem page lists UPSC classroom courses at this Junction Main Road centre: General Studies prelims-cum-mains at ₹1,38,000 (inclusive of tax), CSAT at ₹14,000 and optional subjects at ₹34,000. Its TNPSC page lists a Salem Group I and II Preliminary offline batch at ₹35,000 (checked 29 November 2026).",
+      "highlights": [
+        "UPSC GS prelims-cum-mains, CSAT and optionals",
+        "TNPSC Group I and II prelims batch in Salem",
+        "Fees published on official page",
+        "Academy-wide toppers; ask for Salem results"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "veranda-race-salem",
+      "type": "coaching",
+      "name": "Veranda RACE, Salem",
+      "city": "salem",
+      "locality": "Junction Main Road",
+      "address": "209 Muthu Plaza, Junction Main Road, State Bank Colony, Salem, Tamil Nadu 636004",
+      "estd": null,
+      "exams": [
+        "tnpsc",
+        "ssc",
+        "bank",
+        "railway",
+        "police"
+      ],
+      "verified": true,
+      "website": "https://verandarace.com/branches/salem",
+      "about": "Veranda RACE's official Salem branch page lists Tamil-medium offline courses for TNPSC (₹23,000), SSC (₹25,000), bank and insurance exams (₹24,000), railways (₹23,000) and TNUSRB SI/PC (₹19,000), with named Salem mentors. Open 9 AM to 6 PM (checked 29 November 2026). It does not offer UPSC Civil Services coaching.",
+      "highlights": [
+        "TNPSC, SSC, bank, railway and police courses",
+        "Course fees published (₹19,000 to ₹25,000)",
+        "Tamil-medium offline classes",
+        "No UPSC course listed"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "time-salem-swarnapuri",
+      "type": "coaching",
+      "name": "T.I.M.E., Salem-PG (Swarnapuri)",
+      "city": "salem",
+      "locality": "Swarnapuri",
+      "address": "2nd Floor, NRS Complex, 21 Satyanarayana Road, Swarnapuri, Salem, Tamil Nadu 636004",
+      "estd": null,
+      "exams": [
+        "bank",
+        "cat",
+        "clat",
+        "cuet",
+        "ipmat"
+      ],
+      "verified": true,
+      "website": "https://time4education.com/Salem/Salem-PG/",
+      "about": "T.I.M.E.'s official Salem-PG page lists bank exams, CAT/MBA, CMAT, campus-recruitment training and TANCET for graduates, plus CLAT, CUET, IPM and BBA entrance coaching for school students. The centre director also heads the Erode centre. Fees are not published (checked 29 November 2026).",
+      "highlights": [
+        "Bank exam coaching listed",
+        "Also CAT, CMAT and TANCET",
+        "School-level CLAT, CUET and IPM courses",
+        "Fees not published"
+      ],
+      "mode": "offline"
     }
   ],
   "cityContent": {
@@ -16640,6 +16717,9 @@
     },
     "coaching-mangaluru": {
       "intro": "<p>Mangaluru (Mangalore), the main city of Karnataka's Dakshina Kannada district, draws graduates from Dakshina Kannada, Udupi and north Kerala. T.I.M.E. (Kankanady) and Career Launcher (PVS Circle, Kodialbail) confirm CAT and MBA coaching here on their own official websites. Every listing below has been checked against the institute's official website.</p>"
+    },
+    "coaching-salem": {
+      "intro": "<p>Salem, the main city of western Tamil Nadu's Salem district, draws graduates from Salem, Namakkal, Dharmapuri and Krishnagiri. Shankar IAS Academy (UPSC and TNPSC), Veranda RACE (TNPSC, SSC, bank and police exams) and T.I.M.E. (bank exams) confirm their Salem centres on their own official websites. Every listing below has been checked against the institute's official website.</p>"
     }
   }
 }

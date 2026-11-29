@@ -1,6 +1,91 @@
 /* Newest posts, kept in a separate file because posts.js exceeds the GitHub web editor size limit. */
 module.exports = [
   {
+    "slug": "top-ias-tnpsc-coaching-institutes-salem-2026",
+    "image": "assets/blog/top-ias-tnpsc-coaching-institutes-salem-2026.png",
+    "title": "Top IAS and TNPSC Coaching Institutes in Salem (2026)",
+    "category": "UPSC & Civil Services",
+    "type": "coaching-guides",
+    "date": "29 Nov 2026",
+    "minutes": 5,
+    "cta": {
+      "href": "coaching-salem.html",
+      "text": "Browse all verified coaching institutes in Salem"
+    },
+    "excerpt": "Three institutes confirm Salem centres on their own websites: Shankar IAS Academy for UPSC and TNPSC, Veranda RACE for TNPSC, SSC, bank and police exams, and T.I.M.E. for bank exams. Addresses, published fees and how to choose.",
+    "itemListName": "Top IAS and TNPSC Coaching Institutes in Salem (2026)",
+    "itemList": [
+      {
+        "name": "Shankar IAS Academy, Salem",
+        "url": "https://www.shankariasacademy.com/salem/"
+      },
+      {
+        "name": "Veranda RACE, Salem",
+        "url": "https://verandarace.com/branches/salem"
+      },
+      {
+        "name": "T.I.M.E. Salem-PG, Swarnapuri",
+        "url": "https://time4education.com/Salem/Salem-PG/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which is the best IAS coaching in Salem?",
+        "a": "There is no single best. Shankar IAS Academy is the only national UPSC brand we found with a Salem centre confirmed on its own website as of 29 November 2026. Attend a demo class and compare batch timings before paying."
+      },
+      {
+        "q": "Where is Shankar IAS Academy in Salem?",
+        "a": "No. 207/5 United Arcade, Kauveri Avenue, State Bank Colony, Junction Main Road, Salem 636004, according to the academy's official Salem page."
+      },
+      {
+        "q": "What is the fee for UPSC coaching at Shankar IAS Academy Salem?",
+        "a": "The official Salem page lists ₹1,38,000 (inclusive of tax) for the General Studies prelims-cum-mains course, ₹14,000 for CSAT, ₹34,000 for an optional, and ₹1,86,000 for all three together (checked 29 November 2026)."
+      },
+      {
+        "q": "Where can I join TNPSC coaching in Salem?",
+        "a": "Shankar IAS Academy lists a TNPSC Group I and II Preliminary batch in Salem at ₹35,000, and Veranda RACE lists a TNPSC offline course in Salem at ₹23,000, according to their official pages checked on 29 November 2026."
+      },
+      {
+        "q": "Is there SSC or bank exam coaching in Salem?",
+        "a": "Yes. Veranda RACE's Salem centre lists SSC (₹25,000), bank (₹24,000), railways and TNUSRB SI/PC courses, and T.I.M.E. Salem-PG lists bank exam coaching."
+      }
+    ],
+    "html": "\n<p><strong>Last updated: 29 November 2026.</strong></p>\n<p>Salem, the main city of western Tamil Nadu's Salem district, has three coaching centres for government exams whose addresses and courses are confirmed on the institutes' own websites: Shankar IAS Academy for UPSC and TNPSC, Veranda RACE for TNPSC, SSC, bank and police exams, and T.I.M.E. for bank exams. This guide lists only these three and says what we could not confirm.</p>\n\n<div class=\"tldr-box\"><p class=\"tldr-label\">Quick facts</p>\n<p><strong>City:</strong> Salem, Tamil Nadu</p>\n<p><strong>Exams covered:</strong> UPSC Civil Services, TNPSC Group I, II and IV, plus SSC, bank, railway and TNUSRB police exams</p>\n<p><strong>Institutes listed:</strong> 3 centres, each checked on the institute's official website on 29 November 2026</p>\n<p><strong>Coaching area:</strong> Junction Main Road and State Bank Colony (Shankar IAS and Veranda RACE), plus Swarnapuri (T.I.M.E.)</p>\n<p><strong>Published fees:</strong> UPSC GS prelims-cum-mains ₹1,38,000 (Shankar IAS); TNPSC Group I and II prelims ₹35,000 (Shankar IAS); TNPSC offline ₹23,000 and SSC offline ₹25,000 (Veranda RACE)</p>\n<p><strong>Next UPSC milestone:</strong> CDS (I) and NDA (I) 2027 notifications on 2 December 2026 (<a href=\"https://upsc.gov.in/\" rel=\"noopener\" target=\"_blank\">upsc.gov.in</a>)</p>\n</div>\n\n<h2>Why Salem matters for government-exam aspirants</h2>\n<p>Salem is the largest city between Coimbatore and Chennai on the western side of Tamil Nadu. Graduates from Salem, Namakkal, Dharmapuri and Krishnagiri districts come here for classes instead of moving to Chennai.</p>\n<p>Most of them write TNPSC Group exams, the state's biggest recruitment route, and many also try SSC, bank and railway exams. A smaller group prepares for UPSC Civil Services. A Salem centre lets them prepare while living at home, which matters for a preparation that often takes more than a year.</p>\n\n<h2>How we picked this list</h2>\n<p>We included a centre only if the institute's own website gives a Salem address and lists government-exam coaching there. Directory sites name many more local academies, but without an official page we could check, we did not rank them. We kept the list to three instead of padding it to ten. The order below follows how closely each centre fits UPSC and TNPSC preparation. It is not a judgement of teaching quality, and no paid listing affected it.</p>\n\n<h3>1. Shankar IAS Academy, Junction Main Road</h3>\n<p>Shankar IAS Academy's <a href=\"https://www.shankariasacademy.com/salem/\" rel=\"noopener\" target=\"_blank\">official Salem page</a> gives the centre's address as No. 207/5 United Arcade, Kauveri Avenue, State Bank Colony, Junction Main Road, Salem 636004. For UPSC it lists the General Studies prelims-cum-mains course at ₹1,38,000 (inclusive of tax), CSAT at ₹14,000, optional subjects at ₹34,000, and all three together at ₹1,86,000. Optional batches in subjects such as PSIR, Geography, Sociology and Public Administration started in November 2026, and a Tamil Literature batch is listed from 12 December 2026.</p>\n<p>The academy's <a href=\"https://www.shankariasacademy.com/tnpsc-salem/\" rel=\"noopener\" target=\"_blank\">TNPSC page</a> lists a Salem TNPSC Group I and II Preliminary batch, regular and offline, 10 AM to 1 PM, at ₹35,000. The UPSC and TNPSC toppers shown on its pages are academy-wide results, not Salem-only results, so ask the centre for its own numbers.</p>\n\n<h3>2. Veranda RACE, Junction Main Road</h3>\n<p>Veranda RACE's <a href=\"https://verandarace.com/branches/salem\" rel=\"noopener\" target=\"_blank\">official Salem branch page</a> gives the address as 209 Muthu Plaza, Junction Main Road, State Bank Colony, Salem 636004, open 9 AM to 6 PM. It lists offline courses in Tamil for TNPSC (₹23,000), SSC (₹25,000), bank and insurance exams (₹24,000), railways (₹23,000) and TNUSRB SI/PC (₹19,000), plus a hybrid TNTET course.</p>\n<p>The page names its Salem mentors with their subjects, including TNPSC teachers for History of Tamil Culture and Indian Polity. It does not offer UPSC Civil Services coaching. This is the most affordable option here for a student whose main target is TNPSC Group IV or II, or SSC.</p>\n\n<h3>3. T.I.M.E. Salem-PG, Swarnapuri</h3>\n<p>T.I.M.E.'s <a href=\"https://time4education.com/Salem/Salem-PG/\" rel=\"noopener\" target=\"_blank\">official Salem-PG page</a> lists the centre at 2nd Floor, NRS Complex, 21 Satyanarayana Road, Swarnapuri, Salem 636004. For graduates it lists bank exams, CAT/MBA, CMAT, campus-recruitment training and TANCET. It does not list UPSC or TNPSC coaching, so it is here only for bank-exam aspirants. Fees are not published on the page.</p>\n\n<h2>What we left out, and why</h2>\n<p>Kingmakers IAS Academy has been reported to have opened a Salem branch, but its official website would not load securely when we checked on 29 November 2026, so we could not confirm the address. Several directory sites list local TNPSC academies in Salem; we found no official page confirming a current batch and address for any of them.</p>\n\n<h2>How to choose</h2>\n<p>If UPSC is your main goal, Shankar IAS Academy is the one centre in Salem with a full Civil Services programme on its official website. If TNPSC is the main goal, compare Shankar's ₹35,000 prelims batch with Veranda RACE's ₹23,000 Tamil-medium offline course, and sit in a demo class at both. For SSC or bank exams, Veranda RACE lists both, and T.I.M.E. lists bank exams.</p>\n<p>Ask every centre for its Salem results rather than state or national results, the names of the teachers who will take your batch, and the fee and refund policy in writing. See every verified listing on our <a href=\"coaching-salem.html\">Salem coaching page</a>, or read today's update: <a href=\"ssc-si-delhi-police-capf-2026-paper1-26-november-shift1-cancelled-re-exam-2-december-29nov-update.html\">SSC cancels 26 November Shift-I of SI Paper-1, re-exam on 2 December</a>.</p>\n<p><strong>Last updated: 29 November 2026.</strong></p>\n"
+  },
+  {
+    "slug": "ssc-si-delhi-police-capf-2026-paper1-26-november-shift1-cancelled-re-exam-2-december-29nov-update",
+    "image": "assets/blog/ssc-si-delhi-police-capf-2026-paper1-26-november-shift1-cancelled-re-exam-2-december-29nov-update.png",
+    "title": "SSC Cancels 26 November Shift-I of SI in Delhi Police and CAPFs 2026 Paper-1; Re-Exam on 2 December",
+    "category": "SSC, Defence & Govt Exams",
+    "type": "exam-news",
+    "date": "29 Nov 2026",
+    "minutes": 4,
+    "cta": {
+      "href": "coaching.html?exam=ssc",
+      "text": "Compare verified SSC coaching institutes"
+    },
+    "excerpt": "SSC found repeated questions in Shift-I of the Sub-Inspector in Delhi Police and CAPFs 2026 Paper-1 held on 26 November, cancelled that shift and will hold a re-exam on 2 December 2026 for candidates who sat in it. Revised venue and admit card details were to go live from 28 November.",
+    "faqs": [
+      {
+        "q": "Why did SSC cancel the SI Paper-1 exam of 26 November 2026?",
+        "a": "SSC says it observed repetition of questions in the question paper of Shift-I of the Sub-Inspector in Delhi Police and CAPFs Examination 2026 (Paper-1) held on 26 November 2026, so it cancelled that shift. Its notice is dated 27 November 2026."
+      },
+      {
+        "q": "When is the SSC SI (CPO) 2026 Paper-1 re-exam?",
+        "a": "On 2 December 2026 (Wednesday), only for candidates who appeared in Shift-I on 26 November 2026, according to SSC's notice of 27 November 2026."
+      },
+      {
+        "q": "Do all SSC SI 2026 candidates have to write the re-exam?",
+        "a": "No. The notice covers only candidates who appeared in Shift-I on 26 November 2026. Candidates of other shifts and dates are not mentioned in it."
+      },
+      {
+        "q": "Where do I get the admit card for the SI re-exam?",
+        "a": "SSC says the revised venue details and the facility to download the admission certificate will be available on its website, ssc.gov.in, from 28 November 2026."
+      }
+    ],
+    "html": "\n<p><strong>Last updated: 29 November 2026.</strong></p>\n<p>The Staff Selection Commission has cancelled Shift-I of the Sub-Inspector in Delhi Police and CAPFs Examination 2026 (Paper-1) held on 26 November 2026, after finding repeated questions in that paper, and will hold a re-exam on 2 December 2026 for candidates who appeared in that shift, according to its <a href=\"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf\" rel=\"noopener\" target=\"_blank\">notice dated 27 November 2026</a>.</p>\n\n<div class=\"tldr-box\"><p class=\"tldr-label\">Quick facts</p>\n<p><strong>Exam:</strong> Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026, Paper-1 (also called SSC CPO)</p>\n<p><strong>Cancelled:</strong> Shift-I of 26 November 2026 only</p>\n<p><strong>Reason given:</strong> repetition of questions in the Shift-I question paper</p>\n<p><strong>Re-exam:</strong> 2 December 2026 (Wednesday), only for candidates who appeared in that shift</p>\n<p><strong>Revised venue and admit card:</strong> on ssc.gov.in from 28 November 2026</p>\n<p><strong>Official source:</strong> <a href=\"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf\" rel=\"noopener\" target=\"_blank\">SSC Important Notice, 27 November 2026</a> (F.No. HQ-EC033/7/2025-EC)</p>\n</div>\n\n<h2>What SSC has announced</h2>\n<p>SSC's notice says the Commission observed that questions were repeated in the question paper of Shift-I of SI in Delhi Police and CAPFs Examination 2026 (Paper-1), held on 26 November 2026. It has therefore decided to cancel the exam held in that shift and to conduct a re-examination for the candidates who appeared in it.</p>\n<p>The re-exam will be held on 2 December 2026, a Wednesday. SSC says details of the revised venue and the facility to download the admission certificate will be available on its website from 28 November 2026. The notice asks candidates to visit the SSC website regularly for further updates.</p>\n<p>The notice does not say how many candidates were in the cancelled shift, and it does not mention any other shift or date. SSC's <a href=\"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf\" rel=\"noopener\" target=\"_blank\">notice of 17 November 2026</a> had put SI 2026 Paper-1 and SI 2025 Paper-2 between 23 and 28 November 2026.</p>\n\n<h2>What it means for students</h2>\n<p>If you wrote SI Paper-1 in the morning shift on 26 November, your earlier attempt does not count. Log in on ssc.gov.in, download the new admission certificate and check the venue carefully, because SSC calls it a revised venue. It may not be the centre you went to on 26 November.</p>\n<p>You have only a few days. Use them for two or three timed mocks and quick revision of General Intelligence, Quantitative Aptitude, General Awareness and English, rather than starting new topics. Carry the same documents and photo ID you would carry for any SSC computer-based exam.</p>\n<p>If you appeared in any other shift, nothing in this notice changes your exam. Do not rely on messages on social media that claim wider cancellations; check the <a href=\"https://ssc.gov.in/home/notice-board\" rel=\"noopener\" target=\"_blank\">SSC notice board</a> instead.</p>\n<p>2 December also falls in the week CHSL 2026 Tier-I begins on 3 December, per SSC's <a href=\"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf\" rel=\"noopener\" target=\"_blank\">notice of 23 November 2026</a>. A candidate who applied for both should check both admission certificates for dates.</p>\n\n<h2>Important pointers, 29 November 2026</h2>\n<ul>\n<li>29 Nov 2026: SSC has cancelled Shift-I of the SI in Delhi Police and CAPFs Examination 2026 (Paper-1) held on 26 November 2026, citing repetition of questions (<a href=\"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf\" rel=\"noopener\" target=\"_blank\">SSC notice, 27 Nov 2026</a>).</li>\n<li>29 Nov 2026: The SI 2026 Paper-1 re-exam for candidates of that shift is on 2 December 2026; revised venue and admit card details were to be available on ssc.gov.in from 28 November 2026 (<a href=\"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf\" rel=\"noopener\" target=\"_blank\">SSC notice, 27 Nov 2026</a>).</li>\n<li>29 Nov 2026: SSC had scheduled SI in DP and CAPFs 2026 (Paper-1) and SI 2025 (Paper-2) from 23 to 28 November 2026, and asked GD Constable candidates whose PET/PST clashed with these dates to email the PET/PST authority for rescheduling (<a href=\"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf\" rel=\"noopener\" target=\"_blank\">SSC notice, 17 Nov 2026</a>).</li>\n<li>29 Nov 2026: Kuki community candidates of SSC GD Constable 2026 allotted Group Centre CRPF Langjing, Imphal, must report at STC BSF Camp Churachandpur on 3 December 2026 at 6:00 AM for PET/PST, with their existing admit cards (<a href=\"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice%20GD%20Constable%202026_25112026.pdf\" rel=\"noopener\" target=\"_blank\">SSC notice with CRPF notice, 25 Nov 2026</a>).</li>\n<li>29 Nov 2026: UPSC lists 2 December 2026 as the notification date for both NDA and NA Examination (I), 2027 and CDS Examination (I), 2027, with both exams starting on 11 April 2027 (<a href=\"https://upsc.gov.in/\" rel=\"noopener\" target=\"_blank\">upsc.gov.in, forthcoming examinations</a>).</li>\n</ul>\n<p>Preparing for UPSC or TNPSC in western Tamil Nadu? See our new city guide, <a href=\"top-ias-tnpsc-coaching-institutes-salem-2026.html\">Top IAS and TNPSC Coaching Institutes in Salem</a>.</p>\n<p><strong>Last updated: 29 November 2026.</strong></p>\n"
+  },
+  {
     "slug": "top-cat-coaching-institutes-mangaluru-2026",
     "image": "assets/blog/top-cat-coaching-institutes-mangaluru-2026.png",
     "title": "Top CAT Coaching Institutes in Mangaluru (2026)",
