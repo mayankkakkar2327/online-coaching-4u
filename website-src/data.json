@@ -101,7 +101,8 @@
       "solapur",
       "hisar",
       "mangaluru",
-      "salem"
+      "salem",
+      "panipat"
     ],
     "certification": [
       "online"
@@ -16429,6 +16430,56 @@
         "Fees not published"
       ],
       "mode": "offline"
+    },
+    {
+      "slug": "career-launcher-panipat",
+      "type": "coaching",
+      "name": "Career Launcher, Panipat (Model Town)",
+      "city": "panipat",
+      "locality": "Model Town",
+      "address": "74 L, near Sanatan Dharam Mandir, opposite DAV Park, Model Town, Panipat, Haryana 132103",
+      "estd": null,
+      "exams": [
+        "clat",
+        "ailet",
+        "ipmat"
+      ],
+      "verified": true,
+      "website": "https://www.careerlauncher.com/law/coaching-centers/panipat/",
+      "about": "Career Launcher's official law coaching centre page gives this Model Town address for its Panipat centre, with the email panipat.cl@careerlauncher.com, and lists the LST Span, LST Span Extended and LST Plus law entrance programmes. The centre's city page describes IPM/BBA and law coaching with free demo classes. Fees, batch timings and centre-level results are not published (checked 30 November 2026).",
+      "highlights": [
+        "Official CL law centre page confirms the address",
+        "LST Span, Span Extended and Plus law programmes",
+        "Also IPM/BBA entrance coaching",
+        "Fees and batch timings on enquiry"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "time-panipat",
+      "type": "coaching",
+      "name": "T.I.M.E., Panipat (Main Market, Sector 13-17)",
+      "city": "panipat",
+      "locality": "Sector 13-17",
+      "address": "3rd Floor, SCO 186, opposite Old Mahila Thana, Main Market 13-17, Panipat, Haryana 132103",
+      "estd": null,
+      "exams": [
+        "cuet",
+        "ipmat",
+        "cat",
+        "bank",
+        "ssc"
+      ],
+      "verified": true,
+      "website": "https://time4education.com/Panipat/Panipat",
+      "about": "T.I.M.E.'s official Panipat page describes an authorised centre at this Main Market address, led by centre director Pankaj Chaudhary. It lists BBA, BCA, BMS, CUET, IPM, hotel management and MAH BBA CET courses for school students, and bank exams, CAT, CMAT, MAT, SSC CGL and railway exams for graduates. CLAT appears in the page title but not as a separate course. Fees are not published (checked 30 November 2026).",
+      "highlights": [
+        "CUET, IPM and BBA entrance courses listed",
+        "Also CAT, bank and SSC coaching",
+        "No separate CLAT course listed; ask the centre",
+        "Fees not published"
+      ],
+      "mode": "offline"
     }
   ],
   "cityContent": {
@@ -16720,6 +16771,9 @@
     },
     "coaching-salem": {
       "intro": "<p>Salem, the main city of western Tamil Nadu's Salem district, draws graduates from Salem, Namakkal, Dharmapuri and Krishnagiri. Shankar IAS Academy (UPSC and TNPSC), Veranda RACE (TNPSC, SSC, bank and police exams) and T.I.M.E. (bank exams) confirm their Salem centres on their own official websites. Every listing below has been checked against the institute's official website.</p>"
+    },
+    "coaching-panipat": {
+      "intro": "<p>Panipat, the textile city on NH-44 between Sonipat and Karnal, draws school students from Panipat, Samalkha and nearby towns. Career Launcher (Model Town) confirms law entrance coaching here on its official website, and T.I.M.E. (Main Market, Sector 13-17) lists CUET, IPM, BBA, CAT and bank exam courses. Every listing below has been checked against the institute's official website.</p>"
     }
   }
 }

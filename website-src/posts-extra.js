@@ -1,6 +1,83 @@
 /* Newest posts, kept in a separate file because posts.js exceeds the GitHub web editor size limit. */
 module.exports = [
   {
+    "slug": "top-clat-coaching-institutes-panipat-2026",
+    "image": "assets/blog/top-clat-coaching-institutes-panipat-2026.png",
+    "title": "Top CLAT Coaching Institutes in Panipat (2026)",
+    "category": "CLAT & Law",
+    "type": "coaching-guides",
+    "date": "30 Nov 2026",
+    "minutes": 4,
+    "cta": {
+      "href": "coaching-panipat.html",
+      "text": "Browse all verified coaching institutes in Panipat"
+    },
+    "excerpt": "Career Launcher in Model Town is the only Panipat centre we could confirm for CLAT on an official page. T.I.M.E. in Sector 13-17 lists CUET, IPM and BBA courses. Addresses, courses and what we left out.",
+    "itemListName": "Top CLAT Coaching Institutes in Panipat (2026)",
+    "itemList": [
+      {
+        "name": "Career Launcher, Panipat (Model Town)",
+        "url": "https://www.careerlauncher.com/law/coaching-centers/panipat/"
+      },
+      {
+        "name": "T.I.M.E. Panipat (Main Market, Sector 13-17)",
+        "url": "https://time4education.com/Panipat/Panipat"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which is the best CLAT coaching in Panipat?",
+        "a": "Career Launcher's Model Town centre is the only Panipat centre we found with law entrance coaching confirmed on its own official page, as of 30 November 2026. Attend a demo class and compare it with options in nearby Karnal before paying."
+      },
+      {
+        "q": "Where is Career Launcher in Panipat?",
+        "a": "74 L, near Sanatan Dharam Mandir, opposite DAV Park, Model Town, Panipat, Haryana 132103, according to Career Launcher's official law centre page."
+      },
+      {
+        "q": "Does T.I.M.E. Panipat teach CLAT?",
+        "a": "T.I.M.E. Panipat's page title mentions CLAT, but its course list on 30 November 2026 showed CUET, IPM, BBA, BCA, BMS, hotel management and MAH BBA CET for school students, and no separate CLAT course. Ask the centre directly."
+      },
+      {
+        "q": "What is the fee for CLAT coaching in Panipat?",
+        "a": "Neither centre publishes a fee on its Panipat page. Ask for the total fee and refund policy in writing."
+      }
+    ],
+    "html": "\n<p><strong>Last updated: 30 November 2026.</strong></p>\n<p>Panipat has one CLAT coaching centre we could confirm on an official website, Career Launcher in Model Town, and one more national test-prep centre, T.I.M.E. in the Sector 13-17 main market, that lists CUET, IPM and BBA entrance courses for school students. This guide lists only what we could confirm and says what we could not.</p>\n\n<div class=\"tldr-box\"><p class=\"tldr-label\">Quick facts</p>\n<p><strong>City:</strong> Panipat, Haryana, on NH-44 about 90 km north of Delhi, between Sonipat and Karnal</p>\n<p><strong>Exams covered:</strong> CLAT, AILET and other law entrances; also CUET and IPMAT</p>\n<p><strong>Institutes listed:</strong> 2, each checked on its own official website on 30 November 2026</p>\n<p><strong>Confirmed CLAT centre:</strong> 1 (Career Launcher, Model Town)</p>\n<p><strong>Published fees:</strong> none on either Panipat page</p>\n<p><strong>Next exams:</strong> CLAT 2027 on 6 December 2026 (<a href=\"https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_c257b3f8ebd4418cb494aac198f3ef42_54157.pdf\" rel=\"noopener\" target=\"_blank\">Consortium of NLUs, 21 Nov 2026</a>); AILET 2027 on 13 December 2026 (<a href=\"https://nationallawuniversitydelhi.in/notification/AILET_2027_Admit_Card_Notification.pdf\" rel=\"noopener\" target=\"_blank\">NLU Delhi, 23 Nov 2026</a>)</p>\n</div>\n\n<h2>Why Panipat matters for CLAT aspirants</h2>\n<p>Panipat is a textile and industrial city with a large school-going population, and many families here would rather not send a 16-year-old to Delhi or Chandigarh for two years of coaching. For a Class 11 or 12 student aiming at a five-year law degree, a local centre with weekend or after-school batches is often the practical choice.</p>\n<p>Law entrances such as CLAT, AILET and SLAT test reading comprehension, current affairs, legal and logical reasoning and basic maths. These are skills built over months of steady reading and mock tests, which is why the city's coaching options matter.</p>\n\n<h2>How we picked this list</h2>\n<p>We included an institute only if its own website shows a Panipat address. We ranked a centre for CLAT only if that page also shows law entrance coaching. Directory sites name more law classes in Panipat, but without an official page we did not rank them. We kept the list to two instead of padding it to ten. Paid listings get no extra ranking unless they qualify on the same test. If you run or know an institute that should be here, send us its official page and we will check it.</p>\n\n<h3>1. Career Launcher, Model Town</h3>\n<p>Career Launcher's <a href=\"https://www.careerlauncher.com/law/coaching-centers/panipat/\" rel=\"noopener\" target=\"_blank\">official law coaching centre page for Panipat</a> gives the address as 74 L, near Sanatan Dharam Mandir, opposite DAV Park, Model Town, Panipat, Haryana 132103, with the email panipat.cl@careerlauncher.com. The page lists three law entrance programmes: LST Span, LST Span Extended and LST Plus. The centre's <a href=\"https://www.careerlauncher.com/panipat/\" rel=\"noopener\" target=\"_blank\">own city page</a> describes it as offering IPM/BBA and law coaching, with free demo classes. Career Launcher's law division prepares students for CLAT, AILET and SLAT and publishes national results, but none specific to Panipat. No fee or batch timing is printed, and the phone number on the law page looked malformed when we checked, so use the email or visit the centre.</p>\n\n<h3>2. T.I.M.E., Main Market, Sector 13-17</h3>\n<p>T.I.M.E.'s <a href=\"https://time4education.com/Panipat/Panipat\" rel=\"noopener\" target=\"_blank\">official Panipat page</a> describes an authorised centre at 3rd Floor, SCO 186, opposite Old Mahila Thana, Main Market 13-17, Panipat, Haryana 132103, led by centre director Pankaj Chaudhary. For school students it lists BBA, BCA, BMS, CUET, IPM, hotel management and MAH BBA CET courses; for graduates it lists bank exams, CAT, CMAT, MAT, SSC CGL and railway exams. The page title mentions CLAT, but the course list we saw on 30 November 2026 did not include a separate CLAT course. It suits a student who wants CUET or IPMAT preparation alongside a law entrance plan; ask the centre whether a CLAT batch is running before you join.</p>\n\n<h2>What we left out, and why</h2>\n<p>Law Prep Tutorial's official list of offline centres, checked on 30 November 2026, shows no Panipat branch; its nearest Haryana centre is in Karnal (SCF 25, Sector 13), about 35 km up NH-44. LegalEdge by Toprankers has no Panipat CLAT page. Directory sites list several local law classes in Panipat, but we found no official page confirming a current address and CLAT batch for them. We also left out online-only courses.</p>\n\n<h2>How to choose</h2>\n<p>If you want classroom CLAT coaching inside Panipat, Career Launcher is the only option we could confirm. Its Span programmes are long courses that suit a student starting in Class 11. If you can travel, compare it with the two centres in our <a href=\"top-clat-coaching-institutes-karnal-2026.html\">Karnal CLAT guide</a>.</p>\n<p>Before paying, sit in a demo class. Ask who teaches legal reasoning and English in person, how many full-length mocks you will write, whether AILET and SLAT papers are covered, and the total fee with the refund policy, in writing. See every listing in the city on our <a href=\"coaching-panipat.html\">Panipat coaching page</a>, and read today's <a href=\"mh-cet-law-2027-5-year-llb-two-attempts-28-29-march-24-may-3-year-llb-4-5-may-tentative-30nov-update.html\">MH CET Law 2027 dates update</a>.</p>\n<p><strong>Last updated: 30 November 2026.</strong></p>\n"
+  },
+  {
+    "slug": "mh-cet-law-2027-5-year-llb-two-attempts-28-29-march-24-may-3-year-llb-4-5-may-tentative-30nov-update",
+    "image": "assets/blog/mh-cet-law-2027-5-year-llb-two-attempts-28-29-march-24-may-3-year-llb-4-5-may-tentative-30nov-update.png",
+    "title": "MH CET Law 2027: Five-Year LLB CET Gets Two Attempts (28-29 March and 24 May); Three-Year LLB CET on 4-5 May",
+    "category": "CLAT & Law",
+    "type": "exam-news",
+    "date": "30 Nov 2026",
+    "minutes": 4,
+    "cta": {
+      "href": "coaching.html?exam=clat",
+      "text": "Compare verified law entrance coaching institutes"
+    },
+    "excerpt": "Maharashtra's State CET Cell will hold the five-year LLB CET twice for 2027-28 admissions, on 28-29 March and 24 May 2027, with the better percentile counting. The three-year LLB CET is a single test on 4 and 5 May 2027. All dates are tentative.",
+    "faqs": [
+      {
+        "q": "When is MH CET Law 2027 for the five-year LLB?",
+        "a": "The State CET Cell's tentative schedule, in its press note dated 16 November 2026, gives two attempts: 28 to 29 March 2027 and 24 May 2027."
+      },
+      {
+        "q": "When is MH CET Law 2027 for the three-year LLB?",
+        "a": "On 4 and 5 May 2027 (tentative), as a single CET. The three-year LLB is not among the courses that get two attempts."
+      },
+      {
+        "q": "Do I have to write both five-year LLB CET attempts?",
+        "a": "No. The CET Cell says the first CET is compulsory and the second is optional. If you write both, the higher percentile is used for admission."
+      },
+      {
+        "q": "When does MH CET Law 2027 registration open?",
+        "a": "The press note of 16 November 2026 does not give registration dates. Watch the notices page on cetcell.mahacet.org for the official schedule."
+      }
+    ],
+    "html": "\n<p><strong>Last updated: 30 November 2026.</strong></p>\n<p>Maharashtra's State Common Entrance Test Cell will hold the five-year LLB CET twice for 2027-28 admissions, tentatively on 28 to 29 March 2027 and on 24 May 2027, and will hold the three-year LLB CET once, on 4 and 5 May 2027, according to its <a href=\"https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf\" rel=\"noopener\" target=\"_blank\">press note dated 16 November 2026</a>.</p>\n\n<div class=\"tldr-box\"><p class=\"tldr-label\">Quick facts</p>\n<p><strong>Five-year LLB CET 2027, attempt 1:</strong> 28 to 29 March 2027 (tentative)</p>\n<p><strong>Five-year LLB CET 2027, attempt 2:</strong> 24 May 2027 (tentative)</p>\n<p><strong>Three-year LLB CET 2027:</strong> 4 and 5 May 2027 (tentative), one attempt only</p>\n<p><strong>Rule for two attempts:</strong> first CET compulsory, second optional; the higher percentile counts</p>\n<p><strong>Registration dates:</strong> not announced yet</p>\n<p><strong>Official source:</strong> <a href=\"https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf\" rel=\"noopener\" target=\"_blank\">State CET Cell, Maharashtra, press note of 16 November 2026</a> (in Marathi), listed on the <a href=\"https://cetcell.mahacet.org/notices/\" rel=\"noopener\" target=\"_blank\">CET Cell notices page</a></p>\n</div>\n\n<h2>What the CET Cell has announced</h2>\n<p>The press note sets out tentative dates for 21 CETs for the 2027-28 academic year, to be held between January and 10 June 2027. Eleven of these courses get two attempts. The note says Maharashtra followed the national JEE Main model, which already gives two chances, and had offered two attempts for PCM, PCB and MBA/MMS in earlier years.</p>\n<p>This year the CET Cell has added eight more courses to the two-attempt list, and the five-year LLB is one of them. The others are PGDM, PGCM, BHMCT, BCA, BBA, BMS and BBM. The three-year LLB CET stays a single test.</p>\n<p>The note says the first CET is binding and the second is optional. If a student writes both, the higher percentile score is used for admission. The CET Cell calls the schedule tentative and asks students to follow <a href=\"https://cetcell.mahacet.org/\" rel=\"noopener\" target=\"_blank\">cetcell.mahacet.org</a> for the authorised timetable and further notices. The note does not give registration dates, fees or the number of seats.</p>\n<p>For scale, the note says about 18.14 lakh candidates registered for the 20 CETs held in 2026 and about 16.31 lakh appeared.</p>\n\n<h2>What it means for students</h2>\n<p>If you are in Class 12 and want a five-year BA LLB or BBA LLB in Maharashtra, treat the March attempt as your main exam. It is compulsory, and it falls after your board exams and before most other law entrances. The May attempt is a second chance to improve your percentile, not a replacement.</p>\n<p>Plan around the national calendar too. CLAT 2027 is on 6 December 2026 and AILET 2027 on 13 December 2026, so the MH CET Law attempts come three to six months later. The same reading, legal reasoning and current affairs work carries over, but MH CET Law is a separate test with its own pattern, so take at least a few practice papers in its format before March.</p>\n<p>Graduates aiming for the three-year LLB get one shot, on 4 or 5 May 2027. Keep that window free, and check the CET Cell site for the registration notice in the coming weeks.</p>\n\n<h2>Important pointers, 30 November 2026</h2>\n<ul>\n<li>30 Nov 2026: The five-year LLB CET 2027 in Maharashtra has two tentative attempts, 28 to 29 March 2027 and 24 May 2027, and the higher percentile counts (<a href=\"https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf\" rel=\"noopener\" target=\"_blank\">State CET Cell press note, 16 Nov 2026</a>).</li>\n<li>30 Nov 2026: The three-year LLB CET 2027 in Maharashtra is a single test, tentatively on 4 and 5 May 2027 (<a href=\"https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf\" rel=\"noopener\" target=\"_blank\">State CET Cell press note, 16 Nov 2026</a>).</li>\n<li>30 Nov 2026: CLAT 2027 is on 6 December 2026, and the admit card can be downloaded from the CLAT portal until 1:30 PM that day (<a href=\"https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_c257b3f8ebd4418cb494aac198f3ef42_54157.pdf\" rel=\"noopener\" target=\"_blank\">Consortium of NLUs notification, 21 Nov 2026</a>).</li>\n<li>30 Nov 2026: AILET 2027 is on Sunday, 13 December 2026, from 2:00 PM to 4:00 PM, and admit cards have been on the AILET portal since 24 November 2026 (<a href=\"https://nationallawuniversitydelhi.in/notification/AILET_2027_Admit_Card_Notification.pdf\" rel=\"noopener\" target=\"_blank\">NLU Delhi notification, 23 Nov 2026</a>).</li>\n<li>30 Nov 2026: SLAT 2027 registration and payment close on 4 December 2026; the tests are on 19 and 26 December 2026, admit cards go live on 11 and 18 December, and results are due on 12 January 2027 (<a href=\"https://www.slat-test.org/important-dates.php\" rel=\"noopener\" target=\"_blank\">slat-test.org important dates</a>).</li>\n</ul>\n<p>Preparing for law entrances in Haryana? See our new city guide, <a href=\"top-clat-coaching-institutes-panipat-2026.html\">Top CLAT Coaching Institutes in Panipat</a>.</p>\n<p><strong>Last updated: 30 November 2026.</strong></p>\n"
+  },
+  {
     "slug": "top-ias-tnpsc-coaching-institutes-salem-2026",
     "image": "assets/blog/top-ias-tnpsc-coaching-institutes-salem-2026.png",
     "title": "Top IAS and TNPSC Coaching Institutes in Salem (2026)",
