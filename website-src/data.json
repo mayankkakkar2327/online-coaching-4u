@@ -103,7 +103,8 @@
       "mangaluru",
       "salem",
       "panipat",
-      "ujjain"
+      "ujjain",
+      "bhagalpur"
     ],
     "certification": [
       "online"
@@ -16552,6 +16553,76 @@
         "Address and fees on enquiry"
       ],
       "mode": "offline"
+    },
+    {
+      "slug": "aakash-institute-bhagalpur-adampur",
+      "type": "coaching",
+      "name": "Aakash Institute, Bhagalpur (Adampur)",
+      "city": "bhagalpur",
+      "locality": "Adampur",
+      "address": "RN Plaza, Red Cross Road, Phase 2, Swami Vivekanand Marg, opposite Registry Office, Adampur, Bhagalpur, Bihar 812001",
+      "estd": null,
+      "exams": [
+        "neet",
+        "jee",
+        "foundation"
+      ],
+      "verified": true,
+      "website": "https://centers.aakash.ac.in/aakash-institute-best-neet-iit-jee-coaching-in-adampur-bhagalpur-coaching-center-adampur-bhagalpur-288983/Home",
+      "about": "Aakash's official centre page gives this Adampur address with Medical, Engineering and Foundation streams. Its Bhagalpur NEET page lists the same phone number with a slightly different address line (4th Floor, RN Plaza, Kachari Chowk) and describes crash-cum-repeater courses; parts of that page are out of date. Fees and centre results are not published; scholarships through ANTHE (checked 8 December 2026).",
+      "highlights": [
+        "Official centre page confirms the Adampur address",
+        "NEET, JEE and Foundation streams",
+        "Fees on enquiry; ANTHE scholarships",
+        "Confirm floor and entrance before visiting"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "allen-career-institute-bhagalpur",
+      "type": "coaching",
+      "name": "ALLEN Career Institute, Bhagalpur",
+      "city": "bhagalpur",
+      "locality": "Bhagalpur",
+      "address": "Bhagalpur, Bihar (street address not published on ALLEN's official site; email bhagalpur@allen.in)",
+      "estd": null,
+      "exams": [
+        "neet"
+      ],
+      "verified": true,
+      "website": "https://allen.in/bhagalpur/neet",
+      "about": "ALLEN's official Bhagalpur NEET page lists pre-medical classroom courses for the 2027-28 session: Nurture for Class 10 to 11 moving students and Enthusiast for Class 11 to 12 moving students. ALLEN's contact page lists a Bhagalpur centre (bhagalpur@allen.in). No street address or fee is published, and the page is inconsistent on Nurture's duration (one year on the card, two years in the table) - confirm with the centre (checked 8 December 2026).",
+      "highlights": [
+        "Official ALLEN Bhagalpur NEET course page",
+        "Nurture and Enthusiast classroom courses, 2027-28",
+        "Fee shown only on enquiry",
+        "Address not published; ask the centre"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "pw-vidyapeeth-bhagalpur",
+      "type": "coaching",
+      "name": "PW Vidyapeeth, Bhagalpur (Khanjarpur)",
+      "city": "bhagalpur",
+      "locality": "Khanjarpur",
+      "address": "Katahalbari, Khanjarpur, Bhagalpur, Bihar 812001",
+      "estd": null,
+      "exams": [
+        "neet",
+        "jee",
+        "foundation"
+      ],
+      "verified": true,
+      "website": "https://www.pw.live/offline-centres/batches/vidyapeeth/bhagalpur-br/bhagalpur-vidyapeeth-819371",
+      "about": "Physics Wallah's official Bhagalpur Vidyapeeth page gives this Khanjarpur address for IIT-JEE, NEET and Foundation classroom programmes. For NEET it describes a two-year Class 11 batch, a one-year Class 12 batch and a one-year dropper batch. No individual batch dates or fees were listed when checked (8 December 2026).",
+      "highlights": [
+        "Official page confirms the Khanjarpur address",
+        "NEET Class 11, Class 12 and dropper batches",
+        "Also JEE and Class 8-10 Foundation",
+        "Batch dates and fees on enquiry"
+      ],
+      "mode": "offline"
     }
   ],
   "cityContent": {
@@ -16849,6 +16920,9 @@
     },
     "coaching-ujjain": {
       "intro": "<p>Ujjain, the divisional headquarters about 55 km from Indore, draws school students from Ujjain, Dewas, Shajapur and Agar Malwa districts. Unacademy (Freeganj), Aakash Institute (Dewas Road) and ALLEN confirm JEE coaching in Ujjain on their own official websites. Every listing below has been checked against the institute's official website.</p>"
+    },
+    "coaching-bhagalpur": {
+      "intro": "<p>Bhagalpur, the main city of eastern Bihar, draws school students from Banka, Munger, Jamui and the Kosi belt. Aakash Institute (Adampur), ALLEN and PW Vidyapeeth (Khanjarpur) confirm NEET coaching in Bhagalpur on their own official websites. Every listing below has been checked against the institute's official website.</p>"
     }
   }
 }
