@@ -102,7 +102,8 @@
       "hisar",
       "mangaluru",
       "salem",
-      "panipat"
+      "panipat",
+      "ujjain"
     ],
     "certification": [
       "online"
@@ -16480,6 +16481,77 @@
         "Fees not published"
       ],
       "mode": "offline"
+    },
+    {
+      "slug": "unacademy-centre-ujjain-freeganj",
+      "type": "coaching",
+      "name": "Unacademy Centre, Ujjain (Freeganj)",
+      "city": "ujjain",
+      "locality": "Freeganj",
+      "address": "28/1, Ghatkarpar Marg, behind S.S. Hospital, Freeganj, Ujjain, Madhya Pradesh 456010",
+      "estd": null,
+      "exams": [
+        "jee",
+        "neet",
+        "foundation"
+      ],
+      "verified": true,
+      "website": "https://unacademy.com/goal/Ujjain-jee-coaching/JVITK/centre/Ujjain-Centre/383FYVGMFV",
+      "about": "Unacademy's official Ujjain centre page lists this Freeganj address for IIT JEE, NEET UG and Foundation classroom courses. For JEE it lists one-year Class 11 and Class 12 batches and a one-year dropper batch at Rs 1,40,000 each, and a two-year Class 11 programme at Rs 2,40,000, with batches starting March-April 2027 and an advertised 30% early-bird offer and scholarships of up to 90%. Centre-level results are not published (checked 1 December 2026).",
+      "highlights": [
+        "Official page confirms the Freeganj address",
+        "JEE fees published: Rs 1.4 lakh (1 yr), Rs 2.4 lakh (2 yr)",
+        "Also NEET UG and Foundation batches",
+        "Scholarship test; early-bird offer advertised"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "aakash-institute-ujjain",
+      "type": "coaching",
+      "name": "Aakash Institute, Ujjain (Dewas Road)",
+      "city": "ujjain",
+      "locality": "Vishala Kshetra Colony, Dewas Road",
+      "address": "No 56, Navkar Elite, Dewas Road, Vishala Kshetra Colony, near Lotus showroom, Ujjain, Madhya Pradesh 456010",
+      "estd": null,
+      "exams": [
+        "jee",
+        "neet"
+      ],
+      "verified": true,
+      "website": "https://centers.aakash.ac.in/aakash-institute-best-neet-iit-jee-coaching-in-ujjain-vishala-kshetra-colony-coaching-center-vishala-kshetra-colony-ind-mp-ujjain-102400/Home",
+      "about": "Aakash's official centre page gives this Dewas Road address and describes it as a NEET and IIT-JEE coaching centre. Its Ujjain JEE page lists two-year and one-year classroom courses for Class 11 and 12 and foundation courses for Classes 8-10, but much of that page is out of date (JEE Main 2022, 2021 toppers). Fees and centre results are not published; scholarships are offered through ANTHE (checked 1 December 2026).",
+      "highlights": [
+        "Official centre page confirms the Dewas Road address",
+        "JEE two-year and one-year classroom courses",
+        "Also NEET and foundation courses",
+        "Fees on enquiry; ANTHE scholarships"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "allen-career-institute-ujjain",
+      "type": "coaching",
+      "name": "ALLEN Career Institute, Ujjain",
+      "city": "ujjain",
+      "locality": "Ujjain",
+      "address": "Ujjain, Madhya Pradesh (street address not published on ALLEN's official site; email ujjain@allen.in)",
+      "estd": null,
+      "exams": [
+        "jee",
+        "neet",
+        "foundation"
+      ],
+      "verified": true,
+      "website": "https://allen.in/ujjain/jee-main-advanced",
+      "about": "ALLEN's official Ujjain JEE page lists JEE (Main + Advanced) classroom courses for the 2027-28 session: Nurture and Nurture ACME for Class 10 to 11 moving students, and Enthusiast and Enthusiast ACME for Class 11 to 12 moving students. ALLEN's contact page lists an Ujjain offline centre (ujjain@allen.in). No street address or fee is published, and the course page is inconsistent on duration (one year on the cards, two years in the table) - confirm with the centre (checked 1 December 2026).",
+      "highlights": [
+        "Official ALLEN Ujjain JEE course page",
+        "Nurture and Enthusiast classroom courses, 2027-28",
+        "Also NEET and Class 6-10 courses",
+        "Address and fees on enquiry"
+      ],
+      "mode": "offline"
     }
   ],
   "cityContent": {
@@ -16774,6 +16846,9 @@
     },
     "coaching-panipat": {
       "intro": "<p>Panipat, the textile city on NH-44 between Sonipat and Karnal, draws school students from Panipat, Samalkha and nearby towns. Career Launcher (Model Town) confirms law entrance coaching here on its official website, and T.I.M.E. (Main Market, Sector 13-17) lists CUET, IPM, BBA, CAT and bank exam courses. Every listing below has been checked against the institute's official website.</p>"
+    },
+    "coaching-ujjain": {
+      "intro": "<p>Ujjain, the divisional headquarters about 55 km from Indore, draws school students from Ujjain, Dewas, Shajapur and Agar Malwa districts. Unacademy (Freeganj), Aakash Institute (Dewas Road) and ALLEN confirm JEE coaching in Ujjain on their own official websites. Every listing below has been checked against the institute's official website.</p>"
     }
   }
 }

@@ -1,6 +1,95 @@
 /* Newest posts, kept in a separate file because posts.js exceeds the GitHub web editor size limit. */
 module.exports = [
   {
+    "slug": "top-jee-coaching-institutes-ujjain-2026",
+    "image": "assets/blog/top-jee-coaching-institutes-ujjain-2026.png",
+    "title": "Top JEE Coaching Institutes in Ujjain (2026)",
+    "category": "JEE & Engineering",
+    "type": "coaching-guides",
+    "date": "1 Dec 2026",
+    "minutes": 5,
+    "cta": {
+      "href": "coaching-ujjain.html",
+      "text": "Browse all verified coaching institutes in Ujjain"
+    },
+    "excerpt": "Three JEE coaching brands confirm Ujjain on their official websites: Unacademy in Freeganj (the only one with published fees), Aakash on Dewas Road and ALLEN. What each offers, what they do not publish, and how to choose.",
+    "itemListName": "Top JEE Coaching Institutes in Ujjain (2026)",
+    "itemList": [
+      {
+        "name": "Unacademy Centre, Freeganj, Ujjain",
+        "url": "https://unacademy.com/goal/Ujjain-jee-coaching/JVITK/centre/Ujjain-Centre/383FYVGMFV"
+      },
+      {
+        "name": "Aakash Institute, Dewas Road, Ujjain",
+        "url": "https://centers.aakash.ac.in/aakash-institute-best-neet-iit-jee-coaching-in-ujjain-vishala-kshetra-colony-coaching-center-vishala-kshetra-colony-ind-mp-ujjain-102400/Home"
+      },
+      {
+        "name": "ALLEN Career Institute, Ujjain",
+        "url": "https://allen.in/ujjain/jee-main-advanced"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which is the best JEE coaching in Ujjain?",
+        "a": "There is no single best. Unacademy, Aakash Institute and ALLEN all confirm Ujjain JEE coaching on their official websites. Attend a demo class at each before paying."
+      },
+      {
+        "q": "What is the fee for JEE coaching in Ujjain?",
+        "a": "Unacademy's Freeganj centre lists Rs 1,40,000 for a one-year JEE programme and Rs 2,40,000 for two years, before its advertised early-bird discount (checked 1 December 2026). Aakash and ALLEN do not publish Ujjain fees online."
+      },
+      {
+        "q": "Where is Aakash Institute in Ujjain?",
+        "a": "Aakash's official centre page lists No 56, Navkar Elite, Dewas Road, Vishala Kshetra Colony, Ujjain 456010, near the Lotus showroom."
+      },
+      {
+        "q": "Where is Unacademy's centre in Ujjain?",
+        "a": "Unacademy's official page lists 28/1 Ghatkarpar Marg, behind S.S. Hospital, Freeganj, Ujjain 456010."
+      },
+      {
+        "q": "Does ALLEN have a centre in Ujjain?",
+        "a": "Yes. ALLEN's official site has an Ujjain JEE course page and lists an Ujjain offline centre (ujjain@allen.in) on its contact page, but it does not publish a street address."
+      }
+    ],
+    "html": "\n<p><strong>Last updated: 1 December 2026.</strong></p>\n<p>Three national JEE coaching brands confirm a presence in Ujjain on their own official websites: Aakash Institute on Dewas Road, ALLEN Career Institute, and Unacademy's offline centre in Freeganj. This guide lists only those three and says plainly what each does and does not publish.</p>\n\n<div class=\"tldr-box\"><p class=\"tldr-label\">Quick facts</p>\n<p><strong>City:</strong> Ujjain, Madhya Pradesh</p>\n<p><strong>Exams covered:</strong> JEE Main and JEE Advanced</p>\n<p><strong>Institutes listed:</strong> 3, each checked on its own official website on 1 December 2026</p>\n<p><strong>Coaching areas:</strong> Dewas Road (Vishala Kshetra Colony) and Freeganj</p>\n<p><strong>Published fees:</strong> only Unacademy publishes prices for Ujjain: Rs 1,40,000 for a one-year JEE programme and Rs 2,40,000 for two years, before its advertised early-bird discount</p>\n<p><strong>JEE Main 2027 Session 1:</strong> 20 to 24 and 28 January 2027 (<a href=\"https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf\" rel=\"noopener\" target=\"_blank\">NTA notice</a>)</p>\n<p><strong>JEE Advanced 2027:</strong> Sunday, 23 May 2027 (<a href=\"https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf\" rel=\"noopener\" target=\"_blank\">IIT Delhi press release</a>)</p>\n</div>\n\n<h2>Why Ujjain matters for JEE aspirants</h2>\n<p>Ujjain is a divisional headquarters about 55 km from Indore and the main town for students from Ujjain, Dewas, Shajapur, Agar Malwa and Ratlam districts. For years the usual route for a serious JEE aspirant here was a daily bus to Indore or a hostel in Kota.</p>\n<p>The arrival of national brands with local classrooms gives families a third option: stay at home, attend a local school and travel to Indore only for tests or doubt sessions if needed. That saves on hostel fees and keeps a 16-year-old closer to family during two demanding years.</p>\n<p>Ujjain students also have a strong state option. Madhya Pradesh fills many engineering seats through JEE Main scores, so a good JEE Main percentile matters even for students who do not target the IITs.</p>\n\n<h2>How we picked this list</h2>\n<p>We included an institute only if its own official website confirms Ujjain and JEE coaching. Directory sites name several more local classes, but without an official page we did not rank them. We have kept the list to three instead of padding it to ten. The order below reflects how much each institute publishes about its Ujjain centre, not a judgement of teaching quality. None of these is a paid listing on our site.</p>\n\n<h3>1. Unacademy Centre, Freeganj</h3>\n<p>Unacademy's <a href=\"https://unacademy.com/goal/Ujjain-jee-coaching/JVITK/centre/Ujjain-Centre/383FYVGMFV\" rel=\"noopener\" target=\"_blank\">official Ujjain centre page</a> lists the Freeganj centre at 28/1 Ghatkarpar Marg, behind S.S. Hospital, Freeganj, Ujjain 456010, for IIT JEE, NEET UG and Foundation courses. It is the only one of the three that publishes prices for Ujjain.</p>\n<p>For JEE, the page lists a one-year Class 11 batch (Growth) and a one-year Class 12 batch (Excel) at Rs 1,40,000 each, a two-year Class 11 programme (Growth + Excel) at Rs 2,40,000, and a one-year dropper batch (Conquer) at Rs 1,40,000. Batches start between 15 March and 5 April 2027, and the page advertises a 30 percent early-bird offer and scholarships of up to 90 percent through its tests. Centre-level results are not published. Confirm the final fee after discount in writing.</p>\n\n<h3>2. Aakash Institute, Dewas Road</h3>\n<p>Aakash's <a href=\"https://centers.aakash.ac.in/aakash-institute-best-neet-iit-jee-coaching-in-ujjain-vishala-kshetra-colony-coaching-center-vishala-kshetra-colony-ind-mp-ujjain-102400/Home\" rel=\"noopener\" target=\"_blank\">official centre page</a> gives the address as No 56, Navkar Elite, Dewas Road, Vishala Kshetra Colony, Ujjain 456010, near the Lotus showroom, and describes it as a NEET and IIT-JEE coaching centre. Aakash's <a href=\"https://www.aakash.ac.in/ujjain-city/iit-jee-main-advanced-coaching\" rel=\"noopener\" target=\"_blank\">Ujjain JEE page</a> gives the same address and describes two-year and one-year classroom courses for Class 11 and Class 12 students, plus foundation courses for Classes 8 to 10.</p>\n<p>Much of that JEE page is out of date. It still refers to JEE Main 2022 and 2021 toppers, so treat it as a list of course types, not current batch dates. No fee or Ujjain-specific result is published; Aakash offers scholarships through its ANTHE test.</p>\n\n<h3>3. ALLEN Career Institute, Ujjain</h3>\n<p>ALLEN's <a href=\"https://allen.in/ujjain/jee-main-advanced\" rel=\"noopener\" target=\"_blank\">official Ujjain JEE page</a> lists JEE (Main + Advanced) classroom courses for the 2027-28 session: Nurture and Nurture ACME for Class 10 to 11 moving students, and Enthusiast and Enthusiast ACME for Class 11 to 12 moving students. ALLEN's <a href=\"https://allen.in/contact-us\" rel=\"noopener\" target=\"_blank\">contact page</a> lists an Ujjain offline centre with the email ujjain@allen.in.</p>\n<p>Neither page gives a street address, and the course page is not consistent about duration: the course cards say one year while the table further down says two years. Fees are shown only through a \"check course start dates and fee\" link. Visit the centre, ask for the address and batch duration in writing, and compare the fee with the published Unacademy prices.</p>\n\n<h2>What we left out, and why</h2>\n<p>Directory sites list other Ujjain names under JEE coaching, mostly local tuition classes. For these we found no official page that confirms a current JEE classroom batch at an Ujjain address, so we have not ranked them. PW Vidyapeeth's Ujjain page on pw.live showed no centre listing when we checked on 1 December 2026, and Resonance and Motion do not list an Ujjain study centre on their official websites. Online-only courses are also left out, since students can take them from anywhere.</p>\n\n<h2>How to choose</h2>\n<p>Unacademy suits a family that wants a clear published price before the first visit and can use a scholarship test to bring it down. Aakash suits a student who wants a long-running national brand with a fixed address on Dewas Road and the option of an ANTHE scholarship. ALLEN suits a student who wants the Kota brand's course structure without moving to Kota, provided the centre confirms its address and teaching team.</p>\n<p>Ask every centre the same five questions: how many students sit in one batch, which teachers teach in the classroom rather than on screen, how many full-length JEE Main mocks are included, how doubts are handled outside class hours, and what the refund policy is. Take a demo class before paying, and get the fee and any scholarship in writing.</p>\n<p>Also planning to write VITEEE? Read our update on <a href=\"viteee-2027-100-questions-2-hours-sectional-timers-exam-27-april-2-may-01dec-update.html\">the VITEEE 2027 pattern and dates</a>, and see every verified listing in the city on our <a href=\"coaching-ujjain.html\">Ujjain coaching page</a>.</p>\n<p><strong>Last updated: 1 December 2026.</strong></p>\n"
+  },
+  {
+    "slug": "viteee-2027-100-questions-2-hours-sectional-timers-exam-27-april-2-may-01dec-update",
+    "image": "assets/blog/viteee-2027-100-questions-2-hours-sectional-timers-exam-27-april-2-may-01dec-update.png",
+    "title": "VITEEE 2027: 100 Questions in 2 Hours With Sectional Timers; Exam 27 April to 2 May",
+    "category": "JEE & Engineering",
+    "type": "exam-news",
+    "date": "1 Dec 2026",
+    "minutes": 4,
+    "cta": {
+      "href": "coaching.html?exam=jee",
+      "text": "Compare verified JEE coaching institutes"
+    },
+    "excerpt": "VIT's official page shows a 100-question, 2-hour VITEEE 2027 paper with sectional timers and +4/-1 marking, held tentatively from 27 April to 2 May 2027. Applications close 31 March. What changes for students, and five dated pointers.",
+    "faqs": [
+      {
+        "q": "When is VITEEE 2027?",
+        "a": "VIT's official page says VITEEE 2027 will be held tentatively between 27 April and 2 May 2027, with the number of exam days varying by test city."
+      },
+      {
+        "q": "What is the last date to apply for VITEEE 2027?",
+        "a": "31 March 2027. Applications opened on 20 October 2026, according to viteee.vit.ac.in."
+      },
+      {
+        "q": "How many questions are in VITEEE 2027?",
+        "a": "100: 40 in Mathematics (or Biology), 25 in Physics, 25 in Chemistry, 5 in English and 5 in Aptitude."
+      },
+      {
+        "q": "Does VITEEE 2027 have negative marking?",
+        "a": "Yes. Each correct answer earns 4 marks and each wrong answer loses 1 mark. Unanswered questions and those marked for review score zero."
+      },
+      {
+        "q": "Are there sectional time limits in VITEEE 2027?",
+        "a": "Yes. The 2-hour paper gives 50 minutes to Mathematics or Biology, 30 minutes each to Physics and Chemistry, and 10 minutes to English and Aptitude together."
+      }
+    ],
+    "html": "\n<p><strong>Last updated: 1 December 2026.</strong></p>\n<p>VITEEE 2027 will have 100 multiple-choice questions in a 2-hour paper with a fixed time limit for each section, and will be held tentatively between 27 April and 2 May 2027, according to VIT's official admissions page.</p>\n\n<div class=\"tldr-box\"><p class=\"tldr-label\">Quick facts</p>\n<p><strong>Exam:</strong> VIT Engineering Entrance Examination (VITEEE) 2027, for B.Tech admission at VIT Vellore, Chennai, AP and Bhopal</p>\n<p><strong>Applications:</strong> opened 20 October 2026; last date 31 March 2027</p>\n<p><strong>Exam window:</strong> 27 April to 2 May 2027 (tentative)</p>\n<p><strong>Admit card:</strong> 25 to 30 April 2027 (tentative)</p>\n<p><strong>Paper:</strong> 100 questions, 2 hours, +4 for a correct answer, -1 for a wrong one</p>\n<p><strong>Attempts:</strong> one only; a second attempt leads to cancellation</p>\n<p><strong>Source:</strong> <a href=\"https://viteee.vit.ac.in/\" rel=\"noopener\" target=\"_blank\">viteee.vit.ac.in</a> (checked 1 December 2026)</p>\n</div>\n\n<h2>What VIT's page says</h2>\n<p>The VITEEE 2027 paper has 100 questions. Engineering candidates (the MPCEA paper) get 40 questions in Mathematics, 25 in Physics, 25 in Chemistry, 5 in English and 5 in Aptitude. Candidates taking the Biology paper (BPCEA) get 40 Biology questions in place of Mathematics, with the other sections unchanged.</p>\n<p>The exam lasts 2 hours, and each section now has its own timer. Mathematics or Biology gets 50 minutes, Physics 30 minutes, Chemistry 30 minutes, and English and Aptitude together 10 minutes.</p>\n<p>Every question is a multiple-choice question. A correct answer earns 4 marks, a wrong answer loses 1 mark, and an unanswered question or one left marked for review scores zero. The paper is in English only.</p>\n<p>VIT's page also says a candidate can appear only once for VITEEE 2027, and that any violation will lead to cancellation of the application and admission. The number of exam days will vary between test cities.</p>\n\n<h2>Key dates</h2>\n<p>Online applications opened on 20 October 2026 and close on 31 March 2027. Admit cards are tentatively due between 25 and 30 April 2027, and the exam runs from 27 April to 2 May 2027. VIT expects to declare results in the second week of May 2027, with online counselling starting the same week. All dates after 31 March are marked tentative on the official page.</p>\n\n<h2>What it means for students</h2>\n<p>Sectional timers change how you pace the paper. You cannot borrow time from Physics to finish Mathematics, so a slow start in one section cannot be made up later. Practise full mocks with the same split: 50 minutes for 40 Mathematics questions, which is a little over a minute per question, and 30 minutes each for 25 Physics and 25 Chemistry questions.</p>\n<p>Negative marking means guessing has a cost. With +4 and -1, a blind guess among four options has an expected score of zero, so skip questions you cannot narrow down. The 10-minute English and Aptitude block is short; read those questions carefully rather than rushing.</p>\n<p>The VITEEE window falls about three weeks before JEE Advanced 2027 on 23 May and overlaps the tentative MHT CET PCM dates. A student writing all three should book the earliest VITEEE slot that suits their city and keep May for JEE Advanced revision.</p>\n<p>VIT also warns students about fake calls, messages and websites offering direct admission. It says admission is by merit through VITEEE rank only and that it has no agents.</p>\n\n<h2>Important pointers</h2>\n<ul>\n<li><strong>1 Dec 2026:</strong> VITEEE 2027 is tentatively scheduled between 27 April and 2 May 2027, and applications close on 31 March 2027 (<a href=\"https://viteee.vit.ac.in/\" rel=\"noopener\" target=\"_blank\">VIT official page</a>).</li>\n<li><strong>1 Dec 2026:</strong> The VITEEE 2027 paper has 100 questions in 2 hours, with sectional timers of 50, 30, 30 and 10 minutes (<a href=\"https://viteee.vit.ac.in/\" rel=\"noopener\" target=\"_blank\">VIT official page</a>).</li>\n<li><strong>1 Dec 2026:</strong> VITEEE 2027 gives +4 for a correct answer and -1 for a wrong answer, and a candidate may appear only once (<a href=\"https://viteee.vit.ac.in/\" rel=\"noopener\" target=\"_blank\">VIT official page</a>).</li>\n<li><strong>1 Dec 2026:</strong> JEE Main 2027 Session 1 exam city slips are due on 30 December 2026 and admit cards on 13 January 2027, with exams on 20 to 24 and 28 January 2027 (<a href=\"https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf\" rel=\"noopener\" target=\"_blank\">NTA notice, 24 Oct 2026</a>).</li>\n<li><strong>1 Dec 2026:</strong> JEE Advanced 2027 is on Sunday, 23 May 2027, organised by IIT Delhi (<a href=\"https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf\" rel=\"noopener\" target=\"_blank\">IIT Delhi press release, 13 Nov 2026</a>).</li>\n</ul>\n<p>Preparing for JEE and VITEEE in Madhya Pradesh? See our new city guide, <a href=\"top-jee-coaching-institutes-ujjain-2026.html\">Top JEE Coaching Institutes in Ujjain</a>.</p>\n<p><strong>Last updated: 1 December 2026.</strong></p>\n"
+  },
+  {
     "slug": "top-clat-coaching-institutes-panipat-2026",
     "image": "assets/blog/top-clat-coaching-institutes-panipat-2026.png",
     "title": "Top CLAT Coaching Institutes in Panipat (2026)",
