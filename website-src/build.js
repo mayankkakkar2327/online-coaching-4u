@@ -1551,6 +1551,7 @@ function postPage(p) {
   const related = POSTS_BY_DATE.filter(o => o.slug !== p.slug && postExam(o) === postExam(p)).slice(0, 4);
   const more = related.length >= 4 ? related : [...related, ...POSTS.filter(o => o.slug !== p.slug && !related.includes(o))].slice(0, 4);
   const iso = toISODate(p.date);
+  const isoMod = p.updated ? toISODate(p.updated) : iso;
   const faqHtml = p.faqs ? `<h2 id="faq">Frequently asked questions</h2>${p.faqs.map(f => `<h3>${esc(f.q)}</h3><p>${f.a}</p>`).join("")}` : "";
   const articleLd = {
     "@context": "https://schema.org", "@type": "BlogPosting",
@@ -1558,7 +1559,7 @@ function postPage(p) {
     ...(p.image ? { image: [`${B.siteUrl}/${p.image}`] } : {}),
     author: { "@type": "Organization", name: `${B.name} Team`, url: B.siteUrl },
     publisher: { "@type": "Organization", name: B.name, url: B.siteUrl },
-    datePublished: iso, dateModified: iso,
+    datePublished: iso, dateModified: isoMod,
     mainEntityOfPage: { "@type": "WebPage", "@id": `${B.siteUrl}/${p.slug}` }
   };
   const faqLd = p.faqs ? {
@@ -1581,7 +1582,7 @@ function postPage(p) {
 <ol class="toc-list">${tocItems.map((it) => `<li><a href="#${it.id}">${it.text}</a></li>`).join("")}</ol>
 </nav>` : "";
   const words = p.title.split(/\s+/);
-  return head(`${p.metaTitle || p.title} | ${B.name}`, p.excerpt, p.image).replace("</head>", `<meta property="article:published_time" content="${iso}">\n<script type="application/ld+json">${JSON.stringify(articleLd)}</script>\n${faqLd ? `<script type="application/ld+json">${JSON.stringify(faqLd)}</script>\n` : ""}${listLd ? `<script type="application/ld+json">${JSON.stringify(listLd)}</script>\n` : ""}<script type="application/ld+json">${JSON.stringify(crumbLd)}</script>\n</head>`) + header("blog.html") + `
+  return head(`${p.metaTitle || p.title} | ${B.name}`, p.excerpt, p.image).replace("</head>", `<meta property="article:published_time" content="${iso}">${p.updated ? `\n<meta property="article:modified_time" content="${isoMod}">` : ""}\n<script type="application/ld+json">${JSON.stringify(articleLd)}</script>\n${faqLd ? `<script type="application/ld+json">${JSON.stringify(faqLd)}</script>\n` : ""}${listLd ? `<script type="application/ld+json">${JSON.stringify(listLd)}</script>\n` : ""}<script type="application/ld+json">${JSON.stringify(crumbLd)}</script>\n</head>`) + header("blog.html") + `
 <div class="progress" aria-hidden="true"></div>
 <main id="main">
 <section class="page-hero">
@@ -1590,7 +1591,7 @@ ${edgeArt(HERO_ART.c, { hero: true })}
 <nav class="crumbs fadein" style="--d:0ms" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="blog.html">Blogs</a><span aria-hidden="true">/</span><a href="${blogExamFile(postExam(p))}">${esc(postExam(p).label)}</a></nav>
 <div class="post-pills fadein" style="--d:60ms"><a href="${blogExamFile(postExam(p))}">${esc(postExam(p).label)}</a><a href="${blogTypeFile(postType(p))}">${esc(postType(p).label)}</a></div>
 <h1 style="font-size:clamp(32px,4.6vw,56px)">${words.length <= 16 ? hw(p.title) : esc(p.title)}</h1>
-<div class="art-meta fadein" style="--d:300ms"><span>By the ${esc(B.name)} team</span><span>${p.date}</span><span>${p.minutes} min read</span></div>
+<div class="art-meta fadein" style="--d:300ms"><span>By the ${esc(B.name)} team</span><span>${p.date}</span>${p.updated ? `<span>Updated ${p.updated}</span>` : ""}<span>${p.minutes} min read</span></div>
 ${p.image ? `<div class="post-hero-media cut fadein" style="--d:400ms"><img src="${p.image}?v=${ASSET_V}" alt="${esc(p.imageAlt || p.title)}" width="1200" height="630"></div>` : ""}
 </div></div>
 </section>
@@ -1815,7 +1816,7 @@ const today = new Date().toISOString().slice(0, 10);
    stamp on every URL. */
 const postDateBySlug = {};
 POSTS.forEach(p => {
-  const iso = toISODate(p.date || "");
+  const iso = toISODate(p.updated || p.date || "");
   postDateBySlug[p.slug] = /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso : today;
 });
 const hubPages = new Set([
