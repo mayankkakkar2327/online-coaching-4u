@@ -104,7 +104,8 @@
       "salem",
       "panipat",
       "ujjain",
-      "bhagalpur"
+      "bhagalpur",
+      "greater-noida"
     ],
     "certification": [
       "online"
@@ -16623,6 +16624,83 @@
         "Batch dates and fees on enquiry"
       ],
       "mode": "offline"
+    },
+    {
+      "slug": "time-greater-noida-alpha-1",
+      "type": "coaching",
+      "name": "T.I.M.E., Greater Noida (Alpha 1)",
+      "city": "greater-noida",
+      "locality": "Alpha 1",
+      "address": "211, Krishna Apra Royal Plaza, above ICICI Bank, Commercial Belt, Alpha 1, Greater Noida, Uttar Pradesh 201308",
+      "estd": null,
+      "exams": [
+        "cat",
+        "bank",
+        "ssc",
+        "clat",
+        "cuet",
+        "ipmat"
+      ],
+      "verified": true,
+      "website": "https://time4education.com/Greater%20Noida",
+      "about": "T.I.M.E.'s official Greater Noida page lists this Alpha 1 address as its authorised centre. It offers CAT/MBA, CMAT, MAT, GMAT, GRE, bank exams, SSC CGL and railway recruitment, plus CLAT, IPM, CUET and BBA entrance coaching. The page names Sweta Sahu as centre director since 2021. Fees are not published (checked 21 December 2026).",
+      "highlights": [
+        "CAT/MBA, CMAT and MAT listed",
+        "Centre director named on the official page",
+        "Also bank, SSC, CLAT and IPM courses",
+        "Fees not published"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "career-launcher-greater-noida-jagat-farm",
+      "type": "coaching",
+      "name": "Career Launcher, Greater Noida (Jagat Farm)",
+      "city": "greater-noida",
+      "locality": "Jagat Farm, Gamma 1",
+      "address": "S 10, First Floor, Jagat Farm Market, Gamma 1 (above Bata showroom), Greater Noida, Uttar Pradesh 201308",
+      "estd": null,
+      "exams": [
+        "cat",
+        "clat",
+        "ipmat",
+        "cuet"
+      ],
+      "verified": true,
+      "website": "https://www.careerlauncher.com/noida/",
+      "about": "Career Launcher's official Noida page lists this Jagat Farm centre for Greater Noida, alongside Noida Sector 2, Sector 62 and Gaur City. The page offers MBA, law, IPM/BBA and CUET coaching and mentions free demo classes. Batch dates and fees are not published for this centre (checked 21 December 2026).",
+      "highlights": [
+        "MBA, law, IPM/BBA and CUET coaching",
+        "Free demo classes mentioned",
+        "Listed hours: Mon-Sat, 9 AM to 7 PM",
+        "Batches and fees on enquiry"
+      ],
+      "mode": "offline"
+    },
+    {
+      "slug": "iquanta-greater-noida-alpha-1",
+      "type": "coaching",
+      "name": "iQuanta, Greater Noida (Alpha 1)",
+      "city": "greater-noida",
+      "locality": "Alpha 1",
+      "address": "Office No. 301 and 302, MSX Tower 1, Block D, Alpha 1, Greater Noida, Uttar Pradesh 201310",
+      "estd": null,
+      "exams": [
+        "cat",
+        "clat",
+        "ipmat",
+        "cuet"
+      ],
+      "verified": true,
+      "website": "https://www.iquanta.in/offline-center/uttar-pradesh/gr-noida",
+      "about": "iQuanta's official Greater Noida page gives this Alpha 1 address for CAT, CLAT, IPMAT and CUET coaching and names M L Garg as centre director. Its CAT page describes offline lectures with recorded sessions and mock analysis. No Greater Noida fee was visible when checked (21 December 2026).",
+      "highlights": [
+        "Offline CAT lectures with recorded sessions",
+        "Centre director and faculty named",
+        "Also CLAT, IPMAT and CUET",
+        "No fee visible on the centre page"
+      ],
+      "mode": "offline"
     }
   ],
   "cityContent": {
@@ -16923,6 +17001,9 @@
     },
     "coaching-bhagalpur": {
       "intro": "<p>Bhagalpur, the main city of eastern Bihar, draws school students from Banka, Munger, Jamui and the Kosi belt. Aakash Institute (Adampur), ALLEN and PW Vidyapeeth (Khanjarpur) confirm NEET coaching in Bhagalpur on their own official websites. Every listing below has been checked against the institute's official website.</p>"
+    },
+    "coaching-greater-noida": {
+      "intro": "<p>Greater Noida, in Uttar Pradesh's Gautam Buddha Nagar district, has a large cluster of engineering and management colleges around its Knowledge Park sectors. T.I.M.E. and iQuanta (both Alpha 1) and Career Launcher (Jagat Farm) confirm CAT and MBA coaching here on their own official websites. Every listing below has been checked against the institute's official website.</p>"
     }
   }
 }

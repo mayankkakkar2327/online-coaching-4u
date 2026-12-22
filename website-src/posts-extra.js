@@ -1,6 +1,95 @@
 /* Newest posts, kept in a separate file because posts.js exceeds the GitHub web editor size limit. */
 module.exports = [
   {
+    "slug": "top-cat-coaching-institutes-greater-noida-2026",
+    "image": "assets/blog/top-cat-coaching-institutes-greater-noida-2026.png",
+    "title": "Top CAT Coaching Institutes in Greater Noida (2026)",
+    "category": "CAT, IPMAT & MBA",
+    "type": "coaching-guides",
+    "date": "21 Dec 2026",
+    "minutes": 5,
+    "cta": {
+      "href": "coaching-greater-noida.html",
+      "text": "Browse all verified coaching institutes in Greater Noida"
+    },
+    "excerpt": "Three CAT coaching brands publish a Greater Noida address on their own websites: T.I.M.E. and iQuanta in Alpha 1, and Career Launcher at Jagat Farm. What each offers, what none of them publishes, and how to choose.",
+    "itemListName": "Top CAT Coaching Institutes in Greater Noida (2026)",
+    "itemList": [
+      {
+        "name": "T.I.M.E., Alpha 1, Greater Noida",
+        "url": "https://time4education.com/Greater%20Noida"
+      },
+      {
+        "name": "Career Launcher, Jagat Farm, Greater Noida",
+        "url": "https://www.careerlauncher.com/noida/"
+      },
+      {
+        "name": "iQuanta, Alpha 1, Greater Noida",
+        "url": "https://www.iquanta.in/offline-center/uttar-pradesh/gr-noida"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which is the best CAT coaching in Greater Noida?",
+        "a": "There is no single best. T.I.M.E. (Alpha 1), Career Launcher (Jagat Farm) and iQuanta (Alpha 1) all publish a Greater Noida centre on their official websites. Attend a demo class at each before paying."
+      },
+      {
+        "q": "Where is T.I.M.E. in Greater Noida?",
+        "a": "211, Krishna Apra Royal Plaza, above ICICI Bank, Commercial Belt, Alpha 1, Greater Noida 201308, according to T.I.M.E.'s official centre page."
+      },
+      {
+        "q": "Where is Career Launcher in Greater Noida?",
+        "a": "S 10, First Floor, Jagat Farm Market, Gamma 1, Greater Noida 201308, above the Bata showroom, according to Career Launcher's official Noida page."
+      },
+      {
+        "q": "Where is the iQuanta centre in Greater Noida?",
+        "a": "Office No. 301 and 302, MSX Tower 1, Block D, Alpha 1, Greater Noida 201310, according to iQuanta's official centre page."
+      },
+      {
+        "q": "What is the fee for CAT coaching in Greater Noida?",
+        "a": "We found no Greater Noida fee on the centre pages of any of the three when we checked on 21 December 2026. Ask each centre for the fee and refund policy in writing."
+      }
+    ],
+    "html": "\n<p><strong>Last updated: 21 December 2026.</strong></p>\n<p>Three CAT coaching brands publish a Greater Noida centre address on their own official websites: T.I.M.E. and iQuanta, both in Alpha 1, and Career Launcher at Jagat Farm Market in Gamma 1. This guide lists only those three and says plainly what we could not confirm.</p>\n\n<div class=\"tldr-box\"><p class=\"tldr-label\">Quick facts</p>\n<p><strong>City:</strong> Greater Noida, Gautam Buddha Nagar, Uttar Pradesh</p>\n<p><strong>Exams covered:</strong> CAT, plus CMAT and other MBA entrance tests</p>\n<p><strong>Institutes listed:</strong> 3 centres, each checked on the institute's official website on 21 December 2026</p>\n<p><strong>Coaching areas:</strong> Alpha 1 commercial belt and Jagat Farm Market (Gamma 1)</p>\n<p><strong>Next exams:</strong> XAT 2027 on 3 January 2027 (<a href=\"https://xatonline.in/\" rel=\"noopener\" target=\"_blank\">xatonline.in</a>); CMAT 2027 on 11 February 2027 (<a href=\"https://cmat.nta.nic.in/\" rel=\"noopener\" target=\"_blank\">cmat.nta.nic.in</a>)</p>\n<p><strong>Published fees:</strong> none found on the three centre pages</p>\n</div>\n\n<h2>Why Greater Noida matters for MBA aspirants</h2>\n<p>Greater Noida is a student town. The Knowledge Park sectors hold a large cluster of engineering and management colleges, and many final-year BTech and BBA students there prepare for CAT alongside campus placements.</p>\n<p>The older habit was to travel to Noida or Delhi for evening classes. That is hard to keep up for eight or nine months next to a college timetable. A centre in Alpha 1 or Jagat Farm keeps the trip inside the city, which matters more than it sounds once mocks take up every weekend.</p>\n\n<h2>How we picked this list</h2>\n<p>We included a centre only if the institute's own website gives a Greater Noida address and lists CAT or MBA coaching. Directory sites name more local classes, but without an official page we did not rank them. We kept the list to three instead of padding it to ten.</p>\n<p>The order reflects how much detail each institute publishes about its Greater Noida centre. It is not a judgement of teaching quality. None of these is a paid listing on our site.</p>\n\n<h3>1. T.I.M.E., Alpha 1</h3>\n<p>T.I.M.E.'s <a href=\"https://time4education.com/Greater%20Noida\" rel=\"noopener\" target=\"_blank\">official Greater Noida page</a> lists an authorised centre at 211, Krishna Apra Royal Plaza, above ICICI Bank, Commercial Belt, Alpha 1, Greater Noida 201308. For graduates it lists CAT/MBA, CMAT, MAT, GMAT, GRE, bank exams, SSC CGL, railway recruitment and campus-recruitment training. For school students it lists CLAT, IPM, CUET, BBA, BCA, BMS and hotel management.</p>\n<p>The page names Sweta Sahu, an MBA in marketing with a banking background, as centre director since 2021. This is the only one of the three centre pages that names CMAT as a separate course. No fee or centre-level result is published.</p>\n\n<h3>2. Career Launcher, Jagat Farm</h3>\n<p>Career Launcher runs Greater Noida from its <a href=\"https://www.careerlauncher.com/noida/\" rel=\"noopener\" target=\"_blank\">official Noida page</a>, which offers MBA, law, IPM/BBA and CUET coaching across four centres. The Greater Noida one is at S 10, First Floor, Jagat Farm Market, Gamma 1, Greater Noida 201308, above the Bata showroom. The page lists hours of 9 AM to 7 PM, Monday to Saturday, and says free demo classes are available.</p>\n<p>The other three centres are Noida Sector 2, Noida Sector 62 and Gaur City in Noida Extension, so check which one your batch will actually run from. The page does not name teachers, batch dates or fees for Jagat Farm.</p>\n\n<h3>3. iQuanta, Alpha 1</h3>\n<p>iQuanta's <a href=\"https://www.iquanta.in/offline-center/uttar-pradesh/gr-noida\" rel=\"noopener\" target=\"_blank\">official Greater Noida centre page</a> gives the address as Office No. 301 and 302, MSX Tower 1, Block D, Alpha 1, Greater Noida 201310, for CAT, CLAT, IPMAT and CUET. It names M L Garg as centre director, with 30 years of experience, and introduces three more faculty members by name.</p>\n<p>The <a href=\"https://www.iquanta.in/offline-center/uttar-pradesh/gr-noida/cat\" rel=\"noopener\" target=\"_blank\">CAT page</a> describes offline lectures for CAT 2027 with recorded sessions on a dashboard and AI-based mock analysis. The headline figure of over 580 students at 99 percentile or above is iQuanta's own claim for its CAT 2025 batch as a whole, not for Greater Noida. The CAT page has a course-packages section, but we could not see a price in it.</p>\n\n<h2>What we left out, and why</h2>\n<p>We could not open an IMS page for Greater Noida, so we have not listed IMS. A second Career Launcher address, in Tech Zone 4 near Noida Extension, lists school classes and CUET but not CAT, so it is not counted here. Directory sites also name several local tutorials, but we found no official page confirming a current CAT batch and address for them.</p>\n<p>Online-only courses are left out too, since a student can take them from anywhere.</p>\n\n<h2>How to choose</h2>\n<p>T.I.M.E. suits a student who wants CMAT, bank or SSC preparation next to CAT under one roof. Career Launcher suits someone living around Gamma or Jagat Farm, or anyone who may later need to shift to a Noida centre. iQuanta suits a student who wants to know the faculty names before visiting and is comfortable using recorded sessions with classroom teaching.</p>\n<p>T.I.M.E. and iQuanta are both in Alpha 1, so you can visit the two on the same day. Ask each centre the same five questions: who teaches Quant and VARC in the classroom, how many students sit in a batch, how many full-length mocks are included, how many students from this centre crossed 95 percentile last year, and what the refund policy is.</p>\n<p>With CAT 2026 over, students joining now should ask about XAT and CMAT crash batches or early CAT 2027 batches. CMAT forms are still open: read <a href=\"cmat-2027-last-date-extended-23-december-late-fee-28-december-cat-2026-final-answer-key-21dec-update.html\">CMAT 2027 last date extended to 23 December</a>. You can also see every verified listing on our <a href=\"coaching-greater-noida.html\">Greater Noida coaching page</a>.</p>\n<p><strong>Last updated: 21 December 2026.</strong></p>\n"
+  },
+  {
+    "slug": "cmat-2027-last-date-extended-23-december-late-fee-28-december-cat-2026-final-answer-key-21dec-update",
+    "image": "assets/blog/cmat-2027-last-date-extended-23-december-late-fee-28-december-cat-2026-final-answer-key-21dec-update.png",
+    "title": "CMAT 2027 Last Date Extended to 23 December; CAT 2026 Final Answer Key Is Out",
+    "category": "CAT, IPMAT & MBA",
+    "type": "exam-news",
+    "date": "21 Dec 2026",
+    "minutes": 4,
+    "cta": {
+      "href": "coaching.html?exam=cat",
+      "text": "Compare verified CAT and MBA coaching institutes"
+    },
+    "excerpt": "NTA has extended CMAT 2027 applications to 11:50 PM on 23 December, with a Rs 500 late-fee window from 25 to 28 December. The exam is on 11 February 2027. Plus what changed in the CAT 2026 final answer key, and five dated pointers.",
+    "faqs": [
+      {
+        "q": "What is the last date to apply for CMAT 2027?",
+        "a": "23 December 2026, up to 11:50 PM, according to the NTA public notice dated 20 December 2026. The fee can be paid until 11:50 PM on 24 December 2026."
+      },
+      {
+        "q": "Can I apply for CMAT 2027 after 23 December?",
+        "a": "Yes, from 25 to 28 December 2026 (up to 11:50 PM), by paying an additional late fee of Rs 500 over your category-wise exam fee."
+      },
+      {
+        "q": "When is the CMAT 2027 exam?",
+        "a": "11 February 2027, according to the NTA information bulletin. Admit cards are due on 4 February 2027 and the result on 25 February 2027."
+      },
+      {
+        "q": "What is the CMAT 2027 application fee?",
+        "a": "Rs 2,500 for General male candidates. It is Rs 1,250 for General female, Gen-EWS, SC, ST, PwD/PwBD, OBC-NCL and third gender candidates. Bank charges and GST are extra."
+      },
+      {
+        "q": "Has the CAT 2026 result been declared?",
+        "a": "No. As of 21 December 2026, iimcat.ac.in shows the final answer key login but no CAT 2026 result or result date."
+      }
+    ],
+    "html": "\n<p><strong>Last updated: 21 December 2026.</strong></p>\n<p>The last date to apply for CMAT 2027 is now 23 December 2026, up to 11:50 PM, after the National Testing Agency (NTA) extended the earlier 20 December deadline.</p>\n\n<div class=\"tldr-box\"><p class=\"tldr-label\">Quick facts</p>\n<p><strong>Exam:</strong> Common Management Admission Test (CMAT) 2027, conducted by NTA</p>\n<p><strong>Apply without late fee:</strong> up to 11:50 PM, 23 December 2026</p>\n<p><strong>Pay the fee by:</strong> 11:50 PM, 24 December 2026</p>\n<p><strong>Apply with Rs 500 late fee:</strong> 25 to 28 December 2026</p>\n<p><strong>Correction window:</strong> 29 to 31 December 2026</p>\n<p><strong>Exam date:</strong> 11 February 2027</p>\n<p><strong>Source:</strong> <a href=\"https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf\" rel=\"noopener\" target=\"_blank\">NTA public notice, 20 December 2026</a></p>\n</div>\n\n<h2>What NTA has changed</h2>\n<p>The <a href=\"https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf\" rel=\"noopener\" target=\"_blank\">public notice dated 20 December</a> moves four dates. The regular window closes on 23 December instead of 20 December, and fee payment on 24 December instead of 21 December. The late-fee window shifts from 22-25 December to 25-28 December, and corrections from 26-28 December to 29-31 December. Each window ends at 11:50 PM.</p>\n<p>The Rs 500 late fee is charged on top of the normal exam fee and is the same for every category. NTA says all other terms in the <a href=\"https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf\" rel=\"noopener\" target=\"_blank\">information bulletin</a> stay the same. The notice does not touch the exam date.</p>\n\n<h2>Fee, pattern and the dates ahead</h2>\n<p>The exam fee is Rs 2,500 for General male candidates. General female, Gen-EWS, SC, ST, PwD/PwBD, OBC-NCL and third gender candidates pay Rs 1,250. Bank charges and GST are extra.</p>\n<p>CMAT 2027 is a 180-minute computer-based test in English with 100 questions for 400 marks. There are five sections of 20 questions each: Quantitative Techniques and Data Interpretation, Logical Reasoning, Language Comprehension, General Awareness, and Innovation and Entrepreneurship. A correct answer earns 4 marks and a wrong one costs 1.</p>\n<p>The bulletin lists the exam-city announcement on 21 January, admit cards on 4 February, answer key challenges from 19 to 21 February and the result on 25 February 2027.</p>\n\n<h2>CAT 2026: final answer key out, result awaited</h2>\n<p>The CAT 2026 website now shows a login for the final answer key. A <a href=\"https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/Media_Release_Final_Answer_Key_17-12-2026.pdf\" rel=\"noopener\" target=\"_blank\">media release dated 17 December</a> says the CAT Centre received 91 objections between 8 and 10 December and accepted objections to three questions: one in Quantitative Ability in Shift 2, one in Quantitative Ability in Shift 3 and one in Verbal Ability and Reading Comprehension in Shift 2.</p>\n<p>Nothing changed in Data Interpretation and Logical Reasoning, or in any Shift 1 section. The release gives no result date, and <a href=\"https://iimcat.ac.in/\" rel=\"noopener\" target=\"_blank\">iimcat.ac.in</a> had not posted one when we checked on 21 December.</p>\n\n<h2>What it means for you</h2>\n<p>If you wrote CAT on 29 November and are unsure of your score, CMAT is still open for two more days at the normal fee. NTA's bulletin says the score is accepted by all AICTE-approved institutions, though each sets its own cut-off. Submit only one form, since NTA allows one application per candidate.</p>\n<p>If you wrote CAT in Shift 2 or Shift 3, recheck your raw score against the final key instead of the provisional one.</p>\n\n<h2>Important pointers</h2>\n<ul>\n<li><strong>21 Dec 2026:</strong> CMAT 2027 applications close at 11:50 PM on 23 December 2026 without a late fee (<a href=\"https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf\" rel=\"noopener\" target=\"_blank\">NTA notice</a>).</li>\n<li><strong>21 Dec 2026:</strong> CMAT 2027 forms can be submitted from 25 to 28 December 2026 with an additional late fee of Rs 500 for every category (<a href=\"https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf\" rel=\"noopener\" target=\"_blank\">NTA notice</a>).</li>\n<li><strong>21 Dec 2026:</strong> There is no age limit for CMAT 2027, and final-year graduation students can apply if their results will be declared before the 2027-28 admission cycle (<a href=\"https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf\" rel=\"noopener\" target=\"_blank\">NTA information bulletin</a>).</li>\n<li><strong>21 Dec 2026:</strong> The CAT 2026 final answer key reflects accepted objections to three questions out of 91 objections received (<a href=\"https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/Media_Release_Final_Answer_Key_17-12-2026.pdf\" rel=\"noopener\" target=\"_blank\">CAT 2026 media release</a>).</li>\n<li><strong>21 Dec 2026:</strong> The SNAP 2026 result is scheduled for 12 January 2027, after the third and last test on 26 December 2026 (<a href=\"https://www.snaptest.org/\" rel=\"noopener\" target=\"_blank\">snaptest.org</a>).</li>\n</ul>\n<p>Preparing in Delhi NCR? See our new city guide, <a href=\"top-cat-coaching-institutes-greater-noida-2026.html\">Top CAT Coaching Institutes in Greater Noida</a>.</p>\n<p><strong>Last updated: 21 December 2026.</strong></p>\n"
+  },
+  {
     "slug": "best-gdpi-coaching-iim-2027",
     "image": "assets/blog/best-gdpi-coaching-iim-2027.png",
     "title": "Best GDPI Coaching for IIM Interview Calls (2027 Admissions)",
